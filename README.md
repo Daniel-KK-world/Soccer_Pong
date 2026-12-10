@@ -1,5 +1,10 @@
 # ⚽️ Soccer Pong – A Spin on PyPong
 
+This is a spin on pypong.
+
+![capture from game](schreenshot.PNG)
+
+Simply run V4.py to begin
 <img width="376" height="443" alt="image" src="https://github.com/user-attachments/assets/a8be2a96-187d-4964-a9ad-79dd3e7bd026" />
 
 <img width="372" height="440" alt="image" src="https://github.com/user-attachments/assets/e94b1d41-406e-489d-af2e-89a5d01312ff" />
